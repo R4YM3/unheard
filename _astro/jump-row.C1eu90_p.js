@@ -1,0 +1,1 @@
+function e(e){e.addEventListener(`focusin`,t=>{let n=t.target.closest?.(`a`);if(!n)return;let r=n.getBoundingClientRect(),i=e.getBoundingClientRect(),a=Math.max(0,Math.min(8,(i.width-r.width)/2)),o=Math.min(r.left-i.left-a,0)||Math.max(r.right-i.right+a,0);o&&e.scrollBy({left:o,behavior:`instant`})})}export{e as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./jump-row.C1eu90_p.js";document.querySelectorAll(`.oh-jump ul`).forEach(e);
